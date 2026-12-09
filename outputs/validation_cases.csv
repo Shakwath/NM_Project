@@ -1,0 +1,40 @@
+case,method,test,expected,actual,tolerance,result,settings
+1 Linear,Lagrange,P(0.5) = 2*0.5+1,2,2 (|diff| = 4.44e-16),1e-12,PASS,"nodes [0, 0.3, 2], float64"
+1 Linear,Lagrange,"max |f-P| on [0,2], 401 pts",<= 1.000000e-12 (exact),1.332268e-15,-,PASS,"nodes [0, 0.3, 2], float64"
+1 Linear,Newton divided difference,P(0.5) = 2*0.5+1,2,2 (|diff| = 0.00e+00),1e-12,PASS,"nodes [0, 0.3, 2], float64"
+1 Linear,Newton divided difference,"max |f-P| on [0,2], 401 pts",<= 1.000000e-12 (exact),8.881784e-16,-,PASS,"nodes [0, 0.3, 2], float64"
+1 Linear,Piecewise linear,P(0.5) = 2*0.5+1,2,2 (|diff| = 0.00e+00),1e-12,PASS,"nodes [0, 0.3, 2], float64"
+1 Linear,Piecewise linear,"max |f-P| on [0,2], 401 pts",<= 1.000000e-12 (exact),8.881784e-16,-,PASS,"nodes [0, 0.3, 2], float64"
+1 Linear,Natural cubic spline,P(0.5) = 2*0.5+1,2,2 (|diff| = 0.00e+00),1e-12,PASS,"nodes [0, 0.3, 2], float64"
+1 Linear,Natural cubic spline,"max |f-P| on [0,2], 401 pts",<= 1.000000e-12 (exact),8.881784e-16,-,PASS,"nodes [0, 0.3, 2], float64"
+2 Cubic,Lagrange,max |f-P| (degree-3 polynomial is reproduced exactly),<= 1.000000e-11 (exact up to rounding),1.332268e-15,-,PASS,"nodes [-1, 0, 0.4, 2], 401 grid pts on [-1,2], float64"
+2 Cubic,Newton divided difference,max |f-P| (degree-3 polynomial is reproduced exactly),<= 1.000000e-11 (exact up to rounding),8.881784e-16,-,PASS,"nodes [-1, 0, 0.4, 2], 401 grid pts on [-1,2], float64"
+2 Cubic,Lagrange vs Newton,max |P_L - P_N| (same polynomial; difference = rounding),<= 1.000000e-11 (bound),1.776357e-15,-,PASS,"nodes [-1, 0, 0.4, 2], 401 grid pts on [-1,2], float64"
+2 Cubic,Piecewise linear,NOT exact (linear: degree 1; natural spline: f''(x) != 0 at the ends),max error > 1e-3,2.332e+00,-,PASS,"nodes [-1, 0, 0.4, 2], 401 grid pts on [-1,2], float64"
+2 Cubic,Natural cubic spline,NOT exact (linear: degree 1; natural spline: f''(x) != 0 at the ends),max error > 1e-3,1.255e+00,-,PASS,"nodes [-1, 0, 0.4, 2], 401 grid pts on [-1,2], float64"
+3 exp(x),Lagrange,max error vs polynomial error bound e^1.5/4! * max|prod(x-x_i)|,<= 2.159699e-02 (theory),1.076497e-02,-,PASS,"nodes [0, 0.2, 0.9, 1.5], 601 grid pts on [0,1.5], float64"
+3 exp(x),Newton divided difference,max error vs polynomial error bound e^1.5/4! * max|prod(x-x_i)|,<= 2.159699e-02 (theory),1.076497e-02,-,PASS,"nodes [0, 0.2, 0.9, 1.5], 601 grid pts on [0,1.5], float64"
+3 exp(x),Piecewise linear,max error vs h_max^2/8 * max f'',<= 2.745035e-01 (theory),1.509042e-01,-,PASS,"nodes [0, 0.2, 0.9, 1.5], 601 grid pts on [0,1.5], float64"
+3 exp(x),all,max errors (global vs piecewise),recorded,"Lagrange: 1.08e-02, Newton divided difference: 1.08e-02, Piecewise linear: 1.51e-01, Natural cubic spline: 7.77e-02",-,info,"nodes [0, 0.2, 0.9, 1.5], 601 grid pts on [0,1.5], float64"
+4 sin clustered,Lagrange,max error vs |f^(n)|<=1 bound prod|x-x_i|/n!,<= 3.646242e-04 (theory),3.326964e-04,-,PASS,"8 clustered nodes (cluster [0,0.25], gap [0.25,2.6], cluster [2.6,pi]), 1001 grid pts"
+4 sin clustered,Newton divided difference,max error vs |f^(n)|<=1 bound prod|x-x_i|/n!,<= 3.646242e-04 (theory),3.326964e-04,-,PASS,"8 clustered nodes (cluster [0,0.25], gap [0.25,2.6], cluster [2.6,pi]), 1001 grid pts"
+4 sin clustered,Piecewise linear,"largest error lies inside the largest gap [0.25, 2.6]","x* in [0.25, 2.6]","x* = 1.458, error 6.084e-01",-,PASS,"8 clustered nodes (cluster [0,0.25], gap [0.25,2.6], cluster [2.6,pi]), 1001 grid pts"
+4 sin clustered,Natural cubic spline,max error in gap larger than inside clusters,gap error > cluster error,"gap 8.461e-02, clusters 1.463e-03",-,PASS,"8 clustered nodes (cluster [0,0.25], gap [0.25,2.6], cluster [2.6,pi]), 1001 grid pts"
+5 Runge,Piecewise linear,global polynomial oscillates: max error(Lagrange) > max error(method),3.717e+00 > 1.020e-01,"Lagrange 3.717e+00, Piecewise linear 1.020e-01",-,PASS,"13 irregular nodes, 2001 grid pts on [-1,1], float64"
+5 Runge,Natural cubic spline,global polynomial oscillates: max error(Lagrange) > max error(method),3.717e+00 > 1.559e-02,"Lagrange 3.717e+00, Natural cubic spline 1.559e-02",-,PASS,"13 irregular nodes, 2001 grid pts on [-1,1], float64"
+5 Runge,Lagrange,variation ratio TV(P)/TV(data) exceeds that of piecewise linear (extra wiggles),> 1.0 (linear = 1.0),10.050,-,PASS,"13 irregular nodes, 2001 grid pts on [-1,1], float64"
+5 Runge,Lagrange,largest oscillation near the interval ends (|x| > 0.8),|x*| > 0.8,x* = -0.953,-,PASS,"13 irregular nodes, 2001 grid pts on [-1,1], float64"
+6 Natural spline,Natural cubic spline,value continuity at interior knots,<= 1.000000e-09 (tolerance),2.220446e-16,-,PASS,"6 nonuniform nodes [0, 0.4, 1.1, 1.3, 2.5, 4.0], float64"
+6 Natural spline,Natural cubic spline,slope continuity at interior knots,<= 1.000000e-09 (tolerance),1.110223e-16,-,PASS,"6 nonuniform nodes [0, 0.4, 1.1, 1.3, 2.5, 4.0], float64"
+6 Natural spline,Natural cubic spline,curvature continuity at interior knots,<= 1.000000e-09 (tolerance),1.110223e-16,-,PASS,"6 nonuniform nodes [0, 0.4, 1.1, 1.3, 2.5, 4.0], float64"
+6 Natural spline,Natural cubic spline,S''(x_0) = 0 (natural end condition),<= 1.000000e-09 (tolerance),0.000000e+00,-,PASS,"6 nonuniform nodes [0, 0.4, 1.1, 1.3, 2.5, 4.0], float64"
+6 Natural spline,Natural cubic spline,S''(x_n) = 0 (natural end condition),<= 1.000000e-09 (tolerance),0.000000e+00,-,PASS,"6 nonuniform nodes [0, 0.4, 1.1, 1.3, 2.5, 4.0], float64"
+6 Natural spline,Natural cubic spline,interpolation conditions S(x_i) = y_i,<= 1.000000e-09 (tolerance),0.000000e+00,-,PASS,"6 nonuniform nodes [0, 0.4, 1.1, 1.3, 2.5, 4.0], float64"
+6 Natural spline,Natural cubic spline,second derivatives M vs independent dense solve (numpy.linalg.solve),<= 1.000000e-10 (tolerance),2.220446e-16,-,PASS,"6 nonuniform nodes [0, 0.4, 1.1, 1.3, 2.5, 4.0], float64"
+6 Natural spline,Natural cubic spline,max |S - scipy CubicSpline(natural)| on 801 pts,<= 1.000000e-10 (tolerance),2.220446e-16,-,PASS,"6 nonuniform nodes [0, 0.4, 1.1, 1.3, 2.5, 4.0], float64"
+7 Validation,Dataset,duplicate abscissa rejected,error reported,1 error(s),-,PASS,Dataset validation layer
+7 Validation,Dataset,near-coincident nodes warned (not silently changed),warning reported,2 warning(s),-,PASS,Dataset validation layer
+7 Validation,Dataset,insufficient data (1 point) rejected,error reported,1 error(s),-,PASS,Dataset validation layer
+7 Validation,CSV import,missing values reported and rows dropped (no imputation),"2 missing, 3 rows kept","2 missing, 3 rows kept",-,PASS,Dataset validation layer
+7 Validation,CSV import,non-finite value rejected,error reported,1 error(s),-,PASS,Dataset validation layer
+7 Validation,Dataset,unsorted input is sorted and the change logged,"x = [1,2,3] + log entry","x = [1.0, 2.0, 3.0], log: sorted points by x (input was not in increasing order)",-,PASS,Dataset validation layer

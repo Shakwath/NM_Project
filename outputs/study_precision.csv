@@ -1,0 +1,229 @@
+nodes,n,method,precision,series,max_error
+chebyshev,4,Lagrange,float64,Lagrange float64,0.7503001200480193
+chebyshev,4,Lagrange,float32,Lagrange float32,0.7503001093864441
+chebyshev,4,Newton divided difference,float64,Newton divided difference float64,0.7503001200480193
+chebyshev,4,Newton divided difference,float32,Newton divided difference float32,0.7503001093864441
+chebyshev,4,Natural cubic spline,float64,Natural cubic spline float64,0.7446676877937543
+chebyshev,4,Natural cubic spline,float32,Natural cubic spline float32,0.7446676790714264
+chebyshev,6,Lagrange,float64,Lagrange float64,0.5559113388123953
+chebyshev,6,Lagrange,float32,Lagrange float32,0.5559113025665283
+chebyshev,6,Newton divided difference,float64,Newton divided difference float64,0.5559113388123954
+chebyshev,6,Newton divided difference,float32,Newton divided difference float32,0.5559113323688507
+chebyshev,6,Natural cubic spline,float64,Natural cubic spline float64,0.5529300734832577
+chebyshev,6,Natural cubic spline,float32,Natural cubic spline float32,0.55293008685112
+chebyshev,8,Lagrange,float64,Lagrange float64,0.39174028459022836
+chebyshev,8,Lagrange,float32,Lagrange float32,0.39174020290374756
+chebyshev,8,Newton divided difference,float64,Newton divided difference float64,0.39174028459022814
+chebyshev,8,Newton divided difference,float32,Newton divided difference float32,0.39174026250839233
+chebyshev,8,Natural cubic spline,float64,Natural cubic spline float64,0.4003323237631189
+chebyshev,8,Natural cubic spline,float32,Natural cubic spline float32,0.40033233165740967
+chebyshev,10,Lagrange,float64,Lagrange float64,0.2691783353450815
+chebyshev,10,Lagrange,float32,Lagrange float32,0.26917845010757446
+chebyshev,10,Newton divided difference,float64,Newton divided difference float64,0.2691783353450814
+chebyshev,10,Newton divided difference,float32,Newton divided difference float32,0.26917821168899536
+chebyshev,10,Natural cubic spline,float64,Natural cubic spline float64,0.2848203213309948
+chebyshev,10,Natural cubic spline,float32,Natural cubic spline float32,0.2848203778266907
+chebyshev,12,Lagrange,float64,Lagrange float64,0.18275828197363286
+chebyshev,12,Lagrange,float32,Lagrange float32,0.18275827169418335
+chebyshev,12,Newton divided difference,float64,Newton divided difference float64,0.18275828197363297
+chebyshev,12,Newton divided difference,float32,Newton divided difference float32,0.18275827169418335
+chebyshev,12,Natural cubic spline,float64,Natural cubic spline float64,0.2017549216803891
+chebyshev,12,Natural cubic spline,float32,Natural cubic spline float32,0.20175492763519287
+chebyshev,14,Lagrange,float64,Lagrange float64,0.12339767197017926
+chebyshev,14,Lagrange,float32,Lagrange float32,0.12339770793914795
+chebyshev,14,Newton divided difference,float64,Newton divided difference float64,0.12339767197017926
+chebyshev,14,Newton divided difference,float32,Newton divided difference float32,0.12339770793914795
+chebyshev,14,Natural cubic spline,float64,Natural cubic spline float64,0.14321285315818622
+chebyshev,14,Natural cubic spline,float32,Natural cubic spline float32,0.14321279525756836
+chebyshev,16,Lagrange,float64,Lagrange float64,0.08310704778474631
+chebyshev,16,Lagrange,float32,Lagrange float32,0.08310693502426147
+chebyshev,16,Newton divided difference,float64,Newton divided difference float64,0.08310704778474598
+chebyshev,16,Newton divided difference,float32,Newton divided difference float32,0.08310699462890625
+chebyshev,16,Natural cubic spline,float64,Natural cubic spline float64,0.10220020881486247
+chebyshev,16,Natural cubic spline,float32,Natural cubic spline float32,0.10220015048980713
+chebyshev,18,Lagrange,float64,Lagrange float64,0.05590747791183004
+chebyshev,18,Lagrange,float32,Lagrange float32,0.05590742826461792
+chebyshev,18,Newton divided difference,float64,Newton divided difference float64,0.05590747791183004
+chebyshev,18,Newton divided difference,float32,Newton divided difference float32,0.05590754747390747
+chebyshev,18,Natural cubic spline,float64,Natural cubic spline float64,0.07343428357692028
+chebyshev,18,Natural cubic spline,float32,Natural cubic spline float32,0.07343429327011108
+chebyshev,20,Lagrange,float64,Lagrange float64,0.037590328892906144
+chebyshev,20,Lagrange,float32,Lagrange float32,0.03759050369262695
+chebyshev,20,Newton divided difference,float64,Newton divided difference float64,0.037590328892906366
+chebyshev,20,Newton divided difference,float32,Newton divided difference float32,0.0375903844833374
+chebyshev,20,Natural cubic spline,float64,Natural cubic spline float64,0.05316898347940879
+chebyshev,20,Natural cubic spline,float32,Natural cubic spline float32,0.05316895246505737
+chebyshev,22,Lagrange,float64,Lagrange float64,0.025268545687008648
+chebyshev,22,Lagrange,float32,Lagrange float32,0.02526843547821045
+chebyshev,22,Newton divided difference,float64,Newton divided difference float64,0.025268545687008537
+chebyshev,22,Newton divided difference,float32,Newton divided difference float32,0.0252685546875
+chebyshev,22,Natural cubic spline,float64,Natural cubic spline float64,0.038807003845493515
+chebyshev,22,Natural cubic spline,float32,Natural cubic spline float32,0.038807034492492676
+chebyshev,24,Lagrange,float64,Lagrange float64,0.016983931477773218
+chebyshev,24,Lagrange,float32,Lagrange float32,0.016983985900878906
+chebyshev,24,Newton divided difference,float64,Newton divided difference float64,0.016983931477773773
+chebyshev,24,Newton divided difference,float32,Newton divided difference float32,0.10238902932341695
+chebyshev,24,Natural cubic spline,float64,Natural cubic spline float64,0.028560261011325694
+chebyshev,24,Natural cubic spline,float32,Natural cubic spline float32,0.028560280799865723
+chebyshev,26,Lagrange,float64,Lagrange float64,0.011414985541935319
+chebyshev,26,Lagrange,float32,Lagrange float32,0.011414885520935059
+chebyshev,26,Newton divided difference,float64,Newton divided difference float64,0.011414985541934985
+chebyshev,26,Newton divided difference,float32,Newton divided difference float32,0.33927657555203866
+chebyshev,26,Natural cubic spline,float64,Natural cubic spline float64,0.021197584388496393
+chebyshev,26,Natural cubic spline,float32,Natural cubic spline float32,0.021197617053985596
+chebyshev,28,Lagrange,float64,Lagrange float64,0.007671902699208477
+chebyshev,28,Lagrange,float32,Lagrange float32,0.007672131061553955
+chebyshev,28,Newton divided difference,float64,Newton divided difference float64,0.007671902699208255
+chebyshev,28,Newton divided difference,float32,Newton divided difference float32,0.9189517813571877
+chebyshev,28,Natural cubic spline,float64,Natural cubic spline float64,0.015868419152989643
+chebyshev,28,Natural cubic spline,float32,Natural cubic spline float32,0.01586848497390747
+chebyshev,30,Lagrange,float64,Lagrange float64,0.005156161990762187
+chebyshev,30,Lagrange,float32,Lagrange float32,0.005156397819519043
+chebyshev,30,Newton divided difference,float64,Newton divided difference float64,0.005156161990762409
+chebyshev,30,Newton divided difference,float32,Newton divided difference float32,2.3417875321873054
+chebyshev,30,Natural cubic spline,float64,Natural cubic spline float64,0.011982289905670296
+chebyshev,30,Natural cubic spline,float32,Natural cubic spline float32,0.011982321739196777
+chebyshev,32,Lagrange,float64,Lagrange float64,0.0034653579305828908
+chebyshev,32,Lagrange,float32,Lagrange float32,0.00346529483795166
+chebyshev,32,Newton divided difference,float64,Newton divided difference float64,0.0034653579305825577
+chebyshev,32,Newton divided difference,float32,Newton divided difference float32,11.993285516706504
+chebyshev,32,Natural cubic spline,float64,Natural cubic spline float64,0.009126979380552958
+chebyshev,32,Natural cubic spline,float32,Natural cubic spline float32,0.00912696123123169
+chebyshev,34,Lagrange,float64,Lagrange float64,0.0023289961820901484
+chebyshev,34,Lagrange,float32,Lagrange float32,0.002329230308532715
+chebyshev,34,Newton divided difference,float64,Newton divided difference float64,0.0023289961820899263
+chebyshev,34,Newton divided difference,float32,Newton divided difference float32,42.98706688502689
+chebyshev,34,Natural cubic spline,float64,Natural cubic spline float64,0.007013001529651786
+chebyshev,34,Natural cubic spline,float32,Natural cubic spline float32,0.0070130228996276855
+chebyshev,36,Lagrange,float64,Lagrange float64,0.001565269282133741
+chebyshev,36,Lagrange,float32,Lagrange float32,0.0015652179718017578
+chebyshev,36,Newton divided difference,float64,Newton divided difference float64,0.001565269282133408
+chebyshev,36,Newton divided difference,float32,Newton divided difference float32,62.81695620484202
+chebyshev,36,Natural cubic spline,float64,Natural cubic spline float64,0.005435813807564638
+chebyshev,36,Natural cubic spline,float32,Natural cubic spline float32,0.005435824394226074
+chebyshev,38,Lagrange,float64,Lagrange float64,0.0010519840889228194
+chebyshev,38,Lagrange,float32,Lagrange float32,0.0010519027709960938
+chebyshev,38,Newton divided difference,float64,Newton divided difference float64,0.0010519840889229304
+chebyshev,38,Newton divided difference,float32,Newton divided difference float32,211.19728989920696
+chebyshev,38,Natural cubic spline,float64,Natural cubic spline float64,0.004249991716239854
+chebyshev,38,Natural cubic spline,float32,Natural cubic spline float32,0.004249989986419678
+chebyshev,40,Lagrange,float64,Lagrange float64,0.0007070159314981339
+chebyshev,40,Lagrange,float32,Lagrange float32,0.0007072091102600098
+chebyshev,40,Newton divided difference,float64,Newton divided difference float64,0.0007070159314982449
+chebyshev,40,Newton divided difference,float32,Newton divided difference float32,752.6136053485027
+chebyshev,40,Natural cubic spline,float64,Natural cubic spline float64,0.0033514913565128035
+chebyshev,40,Natural cubic spline,float32,Natural cubic spline float32,0.003351449966430664
+uniform,4,Lagrange,float64,Lagrange float64,0.21059639700747657
+uniform,4,Lagrange,float32,Lagrange float32,0.210596301116311
+uniform,4,Newton divided difference,float64,Newton divided difference float64,0.21059639700747745
+uniform,4,Newton divided difference,float32,Newton divided difference float32,0.21059636072095578
+uniform,4,Natural cubic spline,float64,Natural cubic spline float64,0.12183232949083378
+uniform,4,Natural cubic spline,float32,Natural cubic spline float32,0.12183234580856461
+uniform,6,Lagrange,float64,Lagrange float64,0.01990427565463293
+uniform,6,Lagrange,float32,Lagrange float32,0.019904284529174643
+uniform,6,Newton divided difference,float64,Newton divided difference float64,0.01990427565463232
+uniform,6,Newton divided difference,float32,Newton divided difference float32,0.01990443354078658
+uniform,6,Natural cubic spline,float64,Natural cubic spline float64,0.016309960075487684
+uniform,6,Natural cubic spline,float32,Natural cubic spline float32,0.016309980970993565
+uniform,8,Lagrange,float64,Lagrange float64,0.0011429480127355118
+uniform,8,Lagrange,float32,Lagrange float32,0.0011430576212556054
+uniform,8,Newton divided difference,float64,Newton divided difference float64,0.0011429480127349012
+uniform,8,Newton divided difference,float32,Newton divided difference float32,0.0011432242782744018
+uniform,8,Natural cubic spline,float64,Natural cubic spline float64,0.006324388022325378
+uniform,8,Natural cubic spline,float32,Natural cubic spline float32,0.006324416433999502
+uniform,10,Lagrange,float64,Lagrange float64,4.4224916379842494e-05
+uniform,10,Lagrange,float32,Lagrange float32,4.450181286225208e-05
+uniform,10,Newton divided difference,float64,Newton divided difference float64,4.422491637967596e-05
+uniform,10,Newton divided difference,float32,Newton divided difference float32,4.566402851841067e-05
+uniform,10,Natural cubic spline,float64,Natural cubic spline float64,0.0034599751932122835
+uniform,10,Natural cubic spline,float32,Natural cubic spline float32,0.003459954899348583
+uniform,12,Lagrange,float64,Lagrange float64,1.2318784878284639e-06
+uniform,12,Lagrange,float32,Lagrange float32,1.582217580287093e-06
+uniform,12,Newton divided difference,float64,Newton divided difference float64,1.2318784881615308e-06
+uniform,12,Newton divided difference,float32,Newton divided difference float32,4.608993349891621e-06
+uniform,12,Natural cubic spline,float64,Natural cubic spline float64,0.002213402638426898
+uniform,12,Natural cubic spline,float32,Natural cubic spline float32,0.0022134662314178266
+uniform,14,Lagrange,float64,Lagrange float64,2.58896277749443e-08
+uniform,14,Lagrange,float32,Lagrange float32,8.794514593180036e-06
+uniform,14,Newton divided difference,float64,Newton divided difference float64,2.5889623000985296e-08
+uniform,14,Newton divided difference,float32,Newton divided difference float32,3.142435399616783e-06
+uniform,14,Natural cubic spline,float64,Natural cubic spline float64,0.0015476186905347133
+uniform,14,Natural cubic spline,float32,Natural cubic spline float32,0.0015476713494528282
+uniform,16,Lagrange,float64,Lagrange float64,4.2503156549855703e-10
+uniform,16,Lagrange,float32,Lagrange float32,1.6992930975956444e-05
+uniform,16,Newton divided difference,float64,Newton divided difference float64,4.2502754094009276e-10
+uniform,16,Newton divided difference,float32,Newton divided difference float32,1.1585852789486317e-05
+uniform,16,Natural cubic spline,float64,Natural cubic spline float64,0.001146505309459922
+uniform,16,Natural cubic spline,float32,Natural cubic spline float32,0.0011464385670986732
+uniform,18,Lagrange,float64,Lagrange float64,5.582978523932525e-12
+uniform,18,Lagrange,float32,Lagrange float32,5.865905052632181e-05
+uniform,18,Newton divided difference,float64,Newton divided difference float64,5.5678794907976226e-12
+uniform,18,Newton divided difference,float32,Newton divided difference float32,1.1165087297926313e-05
+uniform,18,Natural cubic spline,float64,Natural cubic spline float64,0.0008848888158506374
+uniform,18,Natural cubic spline,float32,Natural cubic spline float32,0.0008849117648880855
+uniform,20,Lagrange,float64,Lagrange float64,3.6298741790119493e-13
+uniform,20,Lagrange,float32,Lagrange float32,0.000145273704209109
+uniform,20,Newton divided difference,float64,Newton divided difference float64,2.3842039453825237e-14
+uniform,20,Newton divided difference,float32,Newton divided difference float32,3.513011700123636e-05
+uniform,20,Natural cubic spline,float64,Natural cubic spline float64,0.0007043754107018407
+uniform,20,Natural cubic spline,float32,Natural cubic spline float32,0.0007043296720971592
+uniform,22,Lagrange,float64,Lagrange float64,1.2723710973716607e-12
+uniform,22,Lagrange,float32,Lagrange float32,0.0008730043742997406
+uniform,22,Newton divided difference,float64,Newton divided difference float64,2.47496467764563e-13
+uniform,22,Newton divided difference,float32,Newton divided difference float32,1.1281481700070595e-05
+uniform,22,Natural cubic spline,float64,Natural cubic spline float64,0.0005742657969867171
+uniform,22,Natural cubic spline,float32,Natural cubic spline float32,0.0005742393489829856
+uniform,24,Lagrange,float64,Lagrange float64,5.919903456330644e-12
+uniform,24,Lagrange,float32,Lagrange float32,0.0022195772124477264
+uniform,24,Newton divided difference,float64,Newton divided difference float64,6.049605261182478e-13
+uniform,24,Newton divided difference,float32,Newton divided difference float32,5.42240229080837e-05
+uniform,24,Natural cubic spline,float64,Natural cubic spline float64,0.00047736708377138504
+uniform,24,Natural cubic spline,float32,Natural cubic spline float32,0.0004772647665794716
+uniform,26,Lagrange,float64,Lagrange float64,1.3221979067168377e-11
+uniform,26,Lagrange,float32,Lagrange float32,0.01121265504505825
+uniform,26,Newton divided difference,float64,Newton divided difference float64,3.473332732539802e-13
+uniform,26,Newton divided difference,float32,Newton divided difference float32,0.0006718175497482937
+uniform,26,Natural cubic spline,float64,Natural cubic spline float64,0.0004031718593698608
+uniform,26,Natural cubic spline,float32,Natural cubic spline float32,0.0004031997872324944
+uniform,28,Lagrange,float64,Lagrange float64,3.4081182320733205e-11
+uniform,28,Lagrange,float32,Lagrange float32,0.06895484524706388
+uniform,28,Newton divided difference,float64,Newton divided difference float64,3.3396618803749334e-12
+uniform,28,Newton divided difference,float32,Newton divided difference float32,0.0019490923887064138
+uniform,28,Natural cubic spline,float64,Natural cubic spline float64,0.0003450797648257564
+uniform,28,Natural cubic spline,float32,Natural cubic spline float32,0.0003451361464313629
+uniform,30,Lagrange,float64,Lagrange float64,1.6697429550127652e-10
+uniform,30,Lagrange,float32,Lagrange float32,0.08326086456127935
+uniform,30,Newton divided difference,float64,Newton divided difference float64,2.4586360725109557e-11
+uniform,30,Newton divided difference,float32,Newton divided difference float32,0.009897344443859757
+uniform,30,Natural cubic spline,float64,Natural cubic spline float64,0.0002987003219758755
+uniform,30,Natural cubic spline,float32,Natural cubic spline float32,0.0002987316585204014
+uniform,32,Lagrange,float64,Lagrange float64,4.3459952303592786e-10
+uniform,32,Lagrange,float32,Lagrange float32,0.4305962678942329
+uniform,32,Newton divided difference,float64,Newton divided difference float64,1.8413770508374228e-11
+uniform,32,Newton divided difference,float32,Newton divided difference float32,0.18852655764665535
+uniform,32,Natural cubic spline,float64,Natural cubic spline float64,0.0002610731879197914
+uniform,32,Natural cubic spline,float32,Natural cubic spline float32,0.0002611198649148938
+uniform,34,Lagrange,float64,Lagrange float64,2.1870363853260244e-09
+uniform,34,Lagrange,float32,Lagrange float32,1.728937112428214
+uniform,34,Newton divided difference,float64,Newton divided difference float64,1.753834022455436e-10
+uniform,34,Newton divided difference,float32,Newton divided difference float32,2.3747766247362003
+uniform,34,Natural cubic spline,float64,Natural cubic spline float64,0.0002302359865596626
+uniform,34,Natural cubic spline,float32,Natural cubic spline float32,0.0002301769342841764
+uniform,36,Lagrange,float64,Lagrange float64,1.1651433096115937e-08
+uniform,36,Lagrange,float32,Lagrange float32,14.335860293569802
+uniform,36,Newton divided difference,float64,Newton divided difference float64,5.16005072004333e-10
+uniform,36,Newton divided difference,float32,Newton divided difference float32,5.761162101566195
+uniform,36,Natural cubic spline,float64,Natural cubic spline float64,0.00020452724035047165
+uniform,36,Natural cubic spline,float32,Natural cubic spline float32,0.00020450299433893981
+uniform,38,Lagrange,float64,Lagrange float64,2.0233132252966968e-08
+uniform,38,Lagrange,float32,Lagrange float32,164.11026545904147
+uniform,38,Newton divided difference,float64,Newton divided difference float64,2.353833628010449e-09
+uniform,38,Newton divided difference,float32,Newton divided difference float32,29.84678302427255
+uniform,38,Natural cubic spline,float64,Natural cubic spline float64,0.00018285317164828951
+uniform,38,Natural cubic spline,float32,Natural cubic spline float32,0.00018296857797170385
+uniform,40,Lagrange,float64,Lagrange float64,8.119772482162446e-08
+uniform,40,Lagrange,float32,Lagrange float32,3.232502843557743
+uniform,40,Newton divided difference,float64,Newton divided difference float64,1.0016849238958514e-08
+uniform,40,Newton divided difference,float32,Newton divided difference float32,71.84873578638135
+uniform,40,Natural cubic spline,float64,Natural cubic spline float64,0.00016452766888672143
+uniform,40,Natural cubic spline,float32,Natural cubic spline float32,0.0001645954462196897

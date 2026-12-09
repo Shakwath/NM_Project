@@ -1,0 +1,6 @@
+numpy>=1.24
+matplotlib>=3.7
+pandas>=2.0
+streamlit>=1.35
+# optional: only used to cross-check the spline/PCHIP implementations in tests and the Compare tab
+scipy>=1.10

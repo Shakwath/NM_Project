@@ -1,0 +1,169 @@
+function,nodes,n,method,series,max_error,rmse
+runge,uniform,3,Lagrange,Lagrange / uniform,0.6462292487487393,0.454737926490565
+runge,uniform,3,Piecewise linear,Piecewise linear / uniform,0.41813702879446857,0.28129934695066805
+runge,uniform,3,Natural cubic spline,Natural cubic spline / uniform,0.601194546811499,0.4133625242650886
+runge,uniform,4,Lagrange,Lagrange / uniform,0.7070135746606334,0.24379849995671526
+runge,uniform,4,Piecewise linear,Piecewise linear / uniform,0.7352941176470588,0.2515995634240564
+runge,uniform,4,Natural cubic spline,Natural cubic spline / uniform,0.7013574660633484,0.2400390339519506
+runge,uniform,5,Lagrange,Lagrange / uniform,0.4383566395255679,0.2791175745463941
+runge,uniform,5,Piecewise linear,Piecewise linear / uniform,0.18023061113639816,0.08351071158695463
+runge,uniform,5,Natural cubic spline,Natural cubic spline / uniform,0.27931159236941333,0.14105421366623444
+runge,uniform,6,Lagrange,Lagrange / uniform,0.43269230769230804,0.14606695551886506
+runge,uniform,6,Piecewise linear,Piecewise linear / uniform,0.5000000000000002,0.15403429293254067
+runge,uniform,6,Natural cubic spline,Natural cubic spline / uniform,0.4234817813765184,0.13124226491689087
+runge,uniform,7,Lagrange,Lagrange / uniform,0.6169479236760336,0.2738788033758429
+runge,uniform,7,Piecewise linear,Piecewise linear / uniform,0.06230534797311399,0.028853461974309737
+runge,uniform,7,Natural cubic spline,Natural cubic spline / uniform,0.12929947261927843,0.05437850108513595
+runge,uniform,8,Lagrange,Lagrange / uniform,0.24735860655931485,0.10293035235583567
+runge,uniform,8,Piecewise linear,Piecewise linear / uniform,0.3378378378378377,0.09485271683910092
+runge,uniform,8,Natural cubic spline,Natural cubic spline / uniform,0.2460753323436624,0.07261555987884279
+runge,uniform,9,Lagrange,Lagrange / uniform,1.045173911783697,0.36835893823022464
+runge,uniform,9,Piecewise linear,Piecewise linear / uniform,0.06390126600981616,0.023922410107285977
+runge,uniform,9,Natural cubic spline,Natural cubic spline / uniform,0.056073644925167865,0.020775894809145906
+runge,uniform,10,Lagrange,Lagrange / uniform,0.3002939878926161,0.10957068187264318
+runge,uniform,10,Piecewise linear,Piecewise linear / uniform,0.23584905660377375,0.0601117785037568
+runge,uniform,10,Natural cubic spline,Natural cubic spline / uniform,0.14287435411153848,0.04082603261353407
+runge,uniform,11,Lagrange,Lagrange / uniform,1.9156430502192454,0.5802364816355073
+runge,uniform,11,Piecewise linear,Piecewise linear / uniform,0.06744204365124995,0.023910305866897155
+runge,uniform,11,Natural cubic spline,Natural cubic spline / uniform,0.021973825749581732,0.00715617834397388
+runge,uniform,12,Lagrange,Lagrange / uniform,0.5567554873095741,0.16417120811148952
+runge,uniform,12,Piecewise linear,Piecewise linear / uniform,0.17123287671232845,0.03958313748245771
+runge,uniform,12,Natural cubic spline,Natural cubic spline / uniform,0.08412929383043133,0.023231477055218747
+runge,uniform,13,Lagrange,Lagrange / uniform,3.6632621433136694,0.9899675195186378
+runge,uniform,13,Piecewise linear,Piecewise linear / uniform,0.0650470814349291,0.021552881022467343
+runge,uniform,13,Natural cubic spline,Natural cubic spline / uniform,0.006908625682360281,0.0017856490145280362
+runge,uniform,14,Lagrange,Lagrange / uniform,1.0700405885115274,0.28018324419375235
+runge,uniform,14,Piecewise linear,Piecewise linear / uniform,0.1288659793814434,0.027327470906116234
+runge,uniform,14,Natural cubic spline,Natural cubic spline / uniform,0.050463793129879475,0.013305887380849181
+runge,uniform,15,Lagrange,Lagrange / uniform,7.194881107233196,1.7711033887852474
+runge,uniform,15,Piecewise linear,Piecewise linear / uniform,0.05975960707947925,0.018341473424396307
+runge,uniform,15,Natural cubic spline,Natural cubic spline / uniform,0.0024828634757170787,0.0007549479662387948
+runge,uniform,16,Lagrange,Lagrange / uniform,2.1075518461337026,0.5041249394219265
+runge,uniform,16,Piecewise linear,Piecewise linear / uniform,0.10000000000000009,0.01985762702716801
+runge,uniform,16,Natural cubic spline,Natural cubic spline / uniform,0.0308907468481332,0.00767281958990857
+runge,uniform,17,Lagrange,Lagrange / uniform,14.393851285003166,3.2721796546233994
+runge,uniform,17,Piecewise linear,Piecewise linear / uniform,0.053551836758592763,0.015249905412950876
+runge,uniform,17,Natural cubic spline,Natural cubic spline / uniform,0.003745402833395972,0.0010967207652383807
+runge,uniform,18,Lagrange,Lagrange / uniform,4.223833857728393,0.9360894879280409
+runge,uniform,18,Piecewise linear,Piecewise linear / uniform,0.07961783439490444,0.015132052473454487
+runge,uniform,18,Natural cubic spline,Natural cubic spline / uniform,0.019311829762557964,0.004462275812113981
+runge,uniform,19,Lagrange,Lagrange / uniform,29.185648675492104,6.189807793797471
+runge,uniform,19,Piecewise linear,Piecewise linear / uniform,0.04742934083180861,0.01261771417554122
+runge,uniform,19,Natural cubic spline,Natural cubic spline / uniform,0.003717957708632813,0.0010632753863205127
+runge,uniform,20,Lagrange,Lagrange / uniform,8.578565107214036,1.7779790496407135
+runge,uniform,20,Piecewise linear,Piecewise linear / uniform,0.06476683937823835,0.011988050664860705
+runge,uniform,20,Natural cubic spline,Natural cubic spline / uniform,0.012335579443416123,0.002626379562754955
+runge,uniform,21,Lagrange,Lagrange / uniform,59.82230871068904,11.923548906345951
+runge,uniform,21,Piecewise linear,Piecewise linear / uniform,0.0418344143456697,0.01048806593522577
+runge,uniform,21,Natural cubic spline,Natural cubic spline / uniform,0.0031827727617367296,0.0008789431495387873
+runge,uniform,22,Lagrange,Lagrange / uniform,17.602022112329415,3.4363849654638075
+runge,uniform,22,Piecewise linear,Piecewise linear / uniform,0.05364806866952776,0.009781790477902473
+runge,uniform,22,Natural cubic spline,Natural cubic spline / uniform,0.008052619580569131,0.001571539724259707
+runge,uniform,23,Lagrange,Lagrange / uniform,123.61667382056481,23.302957054263885
+runge,uniform,23,Piecewise linear,Piecewise linear / uniform,0.03689590096075446,0.008797259664171065
+runge,uniform,23,Natural cubic spline,Natural cubic spline / uniform,0.002529433360420885,0.0006760598660201966
+runge,uniform,24,Lagrange,Lagrange / uniform,36.40073431644806,6.734595148721537
+runge,uniform,24,Piecewise linear,Piecewise linear / uniform,0.045126353790613694,0.00815909632933317
+runge,uniform,24,Natural cubic spline,Natural cubic spline / uniform,0.005372462774453357,0.0009611258477588359
+runge,uniform,25,Lagrange,Lagrange / uniform,257.21291233875354,46.082524975937574
+runge,uniform,25,Piecewise linear,Piecewise linear / uniform,0.03261342460261485,0.007458175845397688
+runge,uniform,25,Natural cubic spline,Natural cubic spline / uniform,0.0019256802750562407,0.0005020868613023967
+runge,uniform,26,Lagrange,Lagrange / uniform,75.80396675572825,13.349179124317411
+runge,uniform,26,Piecewise linear,Piecewise linear / uniform,0.03846153846153855,0.0069205343674726945
+runge,uniform,26,Natural cubic spline,Natural cubic spline / uniform,0.0036626350328035073,0.0006040488642307571
+runge,uniform,27,Lagrange,Lagrange / uniform,538.1679859200564,92.02781455575527
+runge,uniform,27,Piecewise linear,Piecewise linear / uniform,0.028926093538427233,0.006391245036884924
+runge,uniform,27,Natural cubic spline,Natural cubic spline / uniform,0.0014268178646723584,0.0003671323939621155
+runge,uniform,28,Lagrange,Lagrange / uniform,158.69657368074922,26.71215964432795
+runge,uniform,28,Piecewise linear,Piecewise linear / uniform,0.03315649867373993,0.005948336047960193
+runge,uniform,28,Natural cubic spline,Natural cubic spline / uniform,0.002550514930717007,0.0003918566431258009
+runge,uniform,29,Lagrange,Lagrange / uniform,1130.9662140867783,185.31010445959936
+runge,uniform,29,Piecewise linear,Piecewise linear / uniform,0.025758999694846407,0.005532577339359497
+runge,uniform,29,Natural cubic spline,Natural cubic spline / uniform,0.001039030716030398,0.0002674819702731659
+runge,uniform,30,Lagrange,Lagrange / uniform,333.93972526116954,53.88200452876627
+runge,uniform,30,Piecewise linear,Piecewise linear / uniform,0.02886836027713635,0.005168826876074298
+runge,uniform,30,Natural cubic spline,Natural cubic spline / uniform,0.001813061130012561,0.00026301963065413354
+runge,chebyshev,3,Lagrange,Lagrange / chebyshev,0.6005976434123751,0.4205804905994117
+runge,chebyshev,3,Piecewise linear,Piecewise linear / chebyshev,0.37026794304146976,0.24874815047088653
+runge,chebyshev,3,Natural cubic spline,Natural cubic spline / chebyshev,0.5525852586455275,0.3789618959619998
+runge,chebyshev,4,Lagrange,Lagrange / chebyshev,0.7503001200480193,0.2697895966096849
+runge,chebyshev,4,Piecewise linear,Piecewise linear / chebyshev,0.7854613708059367,0.2844501972718249
+runge,chebyshev,4,Natural cubic spline,Natural cubic spline / chebyshev,0.7446676877937543,0.2667861939307375
+runge,chebyshev,5,Lagrange,Lagrange / chebyshev,0.40201674193790865,0.2305833676287107
+runge,chebyshev,5,Piecewise linear,Piecewise linear / chebyshev,0.23551532853053964,0.12224185323022162
+runge,chebyshev,5,Natural cubic spline,Natural cubic spline / chebyshev,0.330089616307531,0.17097397205091405
+runge,chebyshev,6,Lagrange,Lagrange / chebyshev,0.5559113388123953,0.18116261564259667
+runge,chebyshev,6,Piecewise linear,Piecewise linear / chebyshev,0.6261238417320962,0.20576876971692373
+runge,chebyshev,6,Natural cubic spline,Natural cubic spline / chebyshev,0.5529300734832577,0.17837033755468673
+runge,chebyshev,7,Lagrange,Lagrange / chebyshev,0.2642267631849871,0.13930873399282853
+runge,chebyshev,7,Piecewise linear,Piecewise linear / chebyshev,0.1345380839391931,0.05796442229245245
+runge,chebyshev,7,Natural cubic spline,Natural cubic spline / chebyshev,0.21359669160908368,0.09554329413370642
+runge,chebyshev,8,Lagrange,Lagrange / chebyshev,0.39174028459022836,0.11986708830819896
+runge,chebyshev,8,Piecewise linear,Piecewise linear / chebyshev,0.4875751957008223,0.14909324563874976
+runge,chebyshev,8,Natural cubic spline,Natural cubic spline / chebyshev,0.4003323237631189,0.12141566855905082
+runge,chebyshev,9,Lagrange,Lagrange / chebyshev,0.17083373973357052,0.0880118003627072
+runge,chebyshev,9,Piecewise linear,Piecewise linear / chebyshev,0.06840193668457706,0.029277315233475137
+runge,chebyshev,9,Natural cubic spline,Natural cubic spline / chebyshev,0.13374942628958975,0.05421317210145304
+runge,chebyshev,10,Lagrange,Lagrange / chebyshev,0.2691783353450815,0.0792270806441627
+runge,chebyshev,10,Piecewise linear,Piecewise linear / chebyshev,0.3795731455253586,0.10904992728672298
+runge,chebyshev,10,Natural cubic spline,Natural cubic spline / chebyshev,0.2848203213309948,0.0831819729789691
+runge,chebyshev,11,Lagrange,Lagrange / chebyshev,0.10915326641231027,0.05708582991469312
+runge,chebyshev,11,Piecewise linear,Piecewise linear / chebyshev,0.05949861766573539,0.02243669652555711
+runge,chebyshev,11,Natural cubic spline,Natural cubic spline / chebyshev,0.0808837368011458,0.030441859085768665
+runge,chebyshev,12,Lagrange,Lagrange / chebyshev,0.18275828197363286,0.052585673009063076
+runge,chebyshev,12,Piecewise linear,Piecewise linear / chebyshev,0.29870191124309153,0.08074244897603122
+runge,chebyshev,12,Natural cubic spline,Natural cubic spline / chebyshev,0.2017549216803891,0.05751775960882279
+runge,chebyshev,13,Lagrange,Lagrange / chebyshev,0.06921570780776654,0.03760770878077964
+runge,chebyshev,13,Piecewise linear,Piecewise linear / chebyshev,0.06511997689148885,0.023020650017874594
+runge,chebyshev,13,Natural cubic spline,Natural cubic spline / chebyshev,0.04714659064629201,0.016604883324485054
+runge,chebyshev,14,Lagrange,Lagrange / chebyshev,0.12339767197017926,0.035068034510041673
+runge,chebyshev,14,Piecewise linear,Piecewise linear / chebyshev,0.238617965425439,0.060617825863754346
+runge,chebyshev,14,Natural cubic spline,Natural cubic spline / chebyshev,0.14321285315818622,0.040068670517679504
+runge,chebyshev,15,Lagrange,Lagrange / chebyshev,0.04660207211184947,0.02499992652394612
+runge,chebyshev,15,Piecewise linear,Piecewise linear / chebyshev,0.06733110957303767,0.02336356626381792
+runge,chebyshev,15,Natural cubic spline,Natural cubic spline / chebyshev,0.02624673806502953,0.008594461438249074
+runge,chebyshev,16,Lagrange,Lagrange / chebyshev,0.08310704778474631,0.02345195370377301
+runge,chebyshev,16,Piecewise linear,Piecewise linear / chebyshev,0.19366803307878544,0.046196234085801535
+runge,chebyshev,16,Natural cubic spline,Natural cubic spline / chebyshev,0.10220020881486247,0.028042721079533522
+runge,chebyshev,17,Lagrange,Lagrange / chebyshev,0.03261337068205716,0.016706307284125452
+runge,chebyshev,17,Piecewise linear,Piecewise linear / chebyshev,0.06691398672889781,0.022522444250882127
+runge,chebyshev,17,Natural cubic spline,Natural cubic spline / chebyshev,0.013626649842165106,0.004035838644074021
+runge,chebyshev,18,Lagrange,Lagrange / chebyshev,0.05590747791183004,0.01571938065926191
+runge,chebyshev,18,Piecewise linear,Piecewise linear / chebyshev,0.15959542366659607,0.03584035058611734
+runge,chebyshev,18,Natural cubic spline,Natural cubic spline / chebyshev,0.07343428357692028,0.019699337042292743
+runge,chebyshev,19,Lagrange,Lagrange / chebyshev,0.022491536293564318,0.011192574866597275
+runge,chebyshev,19,Piecewise linear,Piecewise linear / chebyshev,0.06471493395355332,0.020913489448629287
+runge,chebyshev,19,Natural cubic spline,Natural cubic spline / chebyshev,0.00620988197059924,0.0015659045370360967
+runge,chebyshev,20,Lagrange,Lagrange / chebyshev,0.037590328892906144,0.010552442177102711
+runge,chebyshev,20,Piecewise linear,Piecewise linear / chebyshev,0.1333705783671979,0.028364837798377663
+runge,chebyshev,20,Natural cubic spline,Natural cubic spline / chebyshev,0.05316898347940879,0.013880702670239298
+runge,chebyshev,21,Lagrange,Lagrange / chebyshev,0.015332917318154837,0.007508580333197583
+runge,chebyshev,21,Piecewise linear,Piecewise linear / chebyshev,0.06145633933708161,0.018974514920919394
+runge,chebyshev,21,Natural cubic spline,Natural cubic spline / chebyshev,0.0020212747073068416,0.0006274638012564805
+runge,chebyshev,22,Lagrange,Lagrange / chebyshev,0.025268545687008648,0.0070842646915099325
+runge,chebyshev,22,Piecewise linear,Piecewise linear / chebyshev,0.11287115619688659,0.02290097619989137
+runge,chebyshev,22,Natural cubic spline,Natural cubic spline / chebyshev,0.038807003845493515,0.00979975637585285
+runge,chebyshev,23,Lagrange,Lagrange / chebyshev,0.010358649355367733,0.00504311779568251
+runge,chebyshev,23,Piecewise linear,Piecewise linear / chebyshev,0.05766046279272463,0.01699549428076152
+runge,chebyshev,23,Natural cubic spline,Natural cubic spline / chebyshev,0.0029287613785093924,0.0008402444738224852
+runge,chebyshev,24,Lagrange,Lagrange / chebyshev,0.016983931477773218,0.004759729743522182
+runge,chebyshev,24,Piecewise linear,Piecewise linear / chebyshev,0.09660804284100011,0.018876804849045054
+runge,chebyshev,24,Natural cubic spline,Natural cubic spline / chebyshev,0.028560261011325694,0.006941057561226265
+runge,chebyshev,25,Lagrange,Lagrange / chebyshev,0.006948417548907626,0.003386645421133382
+runge,chebyshev,25,Piecewise linear,Piecewise linear / chebyshev,0.053685290232002525,0.015111875810940291
+runge,chebyshev,25,Natural cubic spline,Natural cubic spline / chebyshev,0.003536813510163217,0.0010274073748290117
+runge,chebyshev,26,Lagrange,Lagrange / chebyshev,0.011414985541935319,0.0031968204470368693
+runge,chebyshev,26,Piecewise linear,Piecewise linear / chebyshev,0.08352654209244714,0.015847300919085653
+runge,chebyshev,26,Natural cubic spline,Natural cubic spline / chebyshev,0.021197584388496393,0.004930168740544956
+runge,chebyshev,27,Lagrange,Lagrange / chebyshev,0.004634684452245352,0.0022757814215360276
+runge,chebyshev,27,Piecewise linear,Piecewise linear / chebyshev,0.04974667412107292,0.013410579458053682
+runge,chebyshev,27,Natural cubic spline,Natural cubic spline / chebyshev,0.0036475656930388123,0.0010531679407583046
+runge,chebyshev,28,Lagrange,Lagrange / chebyshev,0.007671902699208477,0.00214835147117063
+runge,chebyshev,28,Piecewise linear,Piecewise linear / chebyshev,0.07286998657606136,0.01353391618120714
+runge,chebyshev,28,Natural cubic spline,Natural cubic spline / chebyshev,0.015868419152989643,0.0035181662464950796
+runge,chebyshev,29,Lagrange,Lagrange / chebyshev,0.003078158642939255,0.0015294210914959128
+runge,chebyshev,29,Piecewise linear,Piecewise linear / chebyshev,0.045975679471701114,0.011905591519072011
+runge,chebyshev,29,Natural cubic spline,Natural cubic spline / chebyshev,0.0034696157205293954,0.0009847557745615344
+runge,chebyshev,30,Lagrange,Lagrange / chebyshev,0.005156161990762187,0.0014438072845372588
+runge,chebyshev,30,Piecewise linear,Piecewise linear / chebyshev,0.06408781120414941,0.011723284307840505
+runge,chebyshev,30,Natural cubic spline,Natural cubic spline / chebyshev,0.011982289905670296,0.0025235808620635955
